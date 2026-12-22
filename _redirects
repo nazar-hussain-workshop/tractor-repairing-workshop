@@ -1,0 +1,8 @@
+# Purane SEO agency pages -> home page (301)
+/seo-uk.html        /   301
+/seo-usa.html       /   301
+/seo-romania.html   /   301
+/seo-*              /   301
+/blog               /   301
+/blog/*             /   301
+/index.html         /   301

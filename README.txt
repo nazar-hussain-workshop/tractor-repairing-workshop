@@ -1,6 +1,6 @@
-Is folder mein tractor aur 6 masail ki saaf tasveeren (SVG) pehle se mojood hain, kuch karne ki zaroorat nahi:
-tractor.svg, sleeve-boring.svg, crankshaft-balancing.svg, head-facing.svg,
-ring-piston-rod.svg, pump-tappet.svg, engine-overhaul-workshop.svg, og-image.png
-
-Agar baad mein apni asli photo lagani ho to index.html mein us card ka images/xxx.svg
-badal kar apni file ka naam likh dein (jaise images/mera-engine.jpg).
+USTAD NAZAR ENGINEERING WORKSHOP - UPLOAD (GitHub Pages / Netlify)
+1. Poora folder upload karein (index.html, faq.html, 404.html, css/, images/, favicon.svg, sitemap.xml, robots.txt, llms.txt, _redirects, .nojekyll).
+2. index.html, faq.html, 404.html, sitemap.xml, robots.txt, llms.txt mein https://nazar-hussain-workshop.github.io/tractor-repairing-workshop/ ko apne asal address se replace karein.
+3. _redirects sirf Netlify/Cloudflare Pages par chalta hai (GitHub Pages par ignore hota hai).
+4. images/og-image.png purani branding wali hai - naya 1200x630 image (naam + number) lagayein.
+5. Numbers: 0334-7053884 (card wala) aur 0345-4010985. Dono sirf call ke liye - WhatsApp nahi.
